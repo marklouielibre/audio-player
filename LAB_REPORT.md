@@ -1,6 +1,6 @@
 # ESP32 SPIFFS Audio Player Laboratory Report
 
-**Student Name:** Mark Louie A. Libre
+**Student Name:** Mark Louie A. Libre, Ariane Martin, Sofiah Mariell Silao
 **Student ID:** 2024-3370
 **Course / Subject:** BCA152
 **Section:** B186.1  
