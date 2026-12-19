@@ -1,0 +1,22 @@
+[
+    {
+        "animal": "Chipi Chipi",
+        "audio": "chipi_chipi.mp3",
+        "image": "dog.png"
+    },
+    {
+        "animal": "Low Cortisol",
+        "audio": "low_cortisol.mp3",
+        "image": "donkey.png"
+    },
+    {
+        "animal": "Terranova",
+        "audio": "terranova.mp3",
+        "image": "goose.png"
+    },
+    {
+        "animal": "Tiktok Mix",
+        "audio": "tiktok_mix.mp3",
+        "image": "sheep.png"
+    }
+]
