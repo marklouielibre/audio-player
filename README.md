@@ -17,6 +17,11 @@ Features implemented in the checked-in firmware include:
 - A GPIO 23 single-click mute input and top-right MUTE indicator
 - 40 ms input debounce
 
+## Demo
+
+- [Download Full Demo Video (MP4)](https://github.com/marklouielibre/audio-player/releases/download/v1.0-demo/Audio.Player.Demo.mp4)
+- [View Release Page (v1.0-demo)](https://github.com/marklouielibre/audio-player/releases/tag/v1.0-demo)
+
 ## Hardware requirements and pinout
 
 The pin assignments below are confirmed in <code>main/AppAudio.hpp</code>, <code>main/AppUi.hpp</code>, and <code>main/AppButton.hpp</code>. The repository does not include a schematic or hardware photo, so physical wiring should still be checked against the board on the bench.
