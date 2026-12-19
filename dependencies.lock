@@ -1,0 +1,46 @@
+dependencies:
+  chmorgan/esp-audio-player:
+    component_hash: 1cfbca7f90fe9a39aa63cb96ee71ccabe887a7a42bef68589b536ec7914bb2fa
+    dependencies:
+    - name: chmorgan/esp-libhelix-mp3
+      registry_url: https://components.espressif.com
+      require: private
+      version: '>=1.0.0,<2.0.0'
+    - name: idf
+      require: private
+      version: '>=5.0'
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 2.0.1
+  chmorgan/esp-libhelix-mp3:
+    component_hash: cbb76089dc2c5749f7b470e2e70aedc44c9da519e04eb9a67d4c7ec275229e53
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=4.1.0'
+    source:
+      registry_url: https://components.espressif.com
+      type: service
+    version: 1.0.3
+  espressif/ssd1306:
+    component_hash: 102cfc05b1b304862fa3f494e9dd955844bcc5f6cb16596e4ca5df3e6bf9fd0d
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=4.0'
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 1.0.5~1
+  idf:
+    source:
+      type: idf
+    version: 6.1.0
+direct_dependencies:
+- chmorgan/esp-audio-player
+- espressif/ssd1306
+- idf
+manifest_hash: 8a7bcedc98faad16e33b0a69e1f8d3a96bd069a3e4ab397c094a193292c74605
+target: esp32
+version: 3.0.0
