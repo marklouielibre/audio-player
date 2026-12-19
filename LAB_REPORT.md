@@ -1,10 +1,9 @@
 # ESP32 SPIFFS Audio Player Laboratory Report
 
-**Student Name:** [Student Name]  
-**Student ID:** [Student ID]  
-**Course / Subject:** [Course / Subject]  
-**Section:** [Section]  
-**Instructor Name:** [Instructor Name]  
+**Student Name:** Mark Louie A. Libre
+**Student ID:** 2024-3370
+**Course / Subject:** BCA152
+**Section:** B186.1  
 **Date:** December 19, 2026
 
 ## Abstract
