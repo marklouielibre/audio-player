@@ -8,7 +8,7 @@ The video presents our laboratory implementation, including the hardware setup, 
 
 **Google Drive Link:**
 
-[Watch the ESP32 Audio Player Laboratory Video Documentation](https://drive.google.com/file/d/1NB1z9KmTzJGfSc4CFYFvbZWILDJzkFHU/view?usp=drive_link)
+[Watch the ESP32 Audio Player Laboratory Video Documentation](https://drive.google.com/drive/folders/1D_N-s1l4VURGQ9tO581WB0YYFDWoCsBH?usp=drive_link)
 
 **GitHub Release Backup (Download):**
 
